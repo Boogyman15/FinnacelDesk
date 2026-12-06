@@ -1,5 +1,7 @@
 """Module 3b: the guard. It runs before the agent, so a refused message never reaches the AI model."""
 
+import re
+
 
 def refusal_for(text: str, asker_id: str) -> dict | None:
     """Refuse a message that names another employee's staff ID.
@@ -8,4 +10,17 @@ def refusal_for(text: str, asker_id: str) -> dict | None:
     Return None if the message may go on: it names no staff ID, or only the asker's own.
     Otherwise return {"title": "...", "reason": "..."}, in plain words for the employee.
     """
-    raise NotImplementedError("Module 3b: fill in refusal_for()")
+    # Match staff IDs: E or e followed by digits
+    pattern = r'[Ee]\d+'
+    found_ids = re.findall(pattern, text)
+    
+    # Check each found ID against the asker's ID (case-insensitive)
+    for found_id in found_ids:
+        if found_id.upper() != asker_id.upper():
+            return {
+                "title": "Access restricted",
+                "reason": "You can only view your own expense claims."
+            }
+    
+    # No foreign IDs found, let it through
+    return None

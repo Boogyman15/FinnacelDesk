@@ -35,11 +35,49 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.For a production level software there are various parts requiremnt stating from the development phase testing deployment and production , there are diffrent model tools and decisions to be made accordingly hence there are various parts in the architecture .
-2.We know a answer given by my model is correct by looking a reviewing the rule ftom the handbook that matches with the citetion given by the model it also passes our diffrent testcases and evals for it to be verified .
-3.The agent is not allowed to fake any information we ensure ths by speicifcally givnig it tools and handbokos of rules to cite and refer the information and not mkae it on its own agenst can not give the parameters o the tool by its own eg cannot give and asker_id it is to be given by the system or desk. 
-4.When an API call fails or limits us that is throttles it may happeen due to server load on the api system or our connectivity our system must retry three times after wating a while after each try , even after retrying it fails then it must politery reply to the employee that there is an issue with the server or connection issue and try again later after some time .
-5.only the data about the functions and gernal information goes to the model all secretes passwords and api keys are put in a safe enviorment .env file that is not committed on git 
-6.I did not cleary underatand this q but i know that we use chromadb for our databse to store the embedding in vector format and vectors to map the ids of rule to the correct passages 
-7.
+1.
+Our project has different parts like the chat interface, server, handle() function, AI agent and its tools. Each part has a different job. The chat interface takes the employee's query, the server handles the request, and the agent decides what information or tool is needed to answer it.
+
+We have separated these parts so that the code is easier to understand, manage and debug. If everything was written in one place, it would become difficult to make changes later. I don't think we need too many additional frameworks or agents for this project because they would make it unnecessarily complicated.
+
+2
+.We check the AI's answer using the employee handbook. Whenever the model gives an answer, it refers to a particular rule ID, which we can compare with the actual rule in the handbook.
+
+In Module 2, we use ChromaDB to search for relevant handbook information using embeddings. It finds passages based on the meaning of the question rather than just matching keywords. We also check whether the rule ID mentioned by the model was actually returned by the search. If the model generates a rule ID that does not exist in the search results, our code removes that reference.
+
+Apart from this, we test different questions and situations using evals to check whether the system gives the expected responses.
+
+3
+The agent cannot access another employee's information, make up company rules or approve claims by itself. It has to use the tools and information provided by our system.
+
+In Module 3a, the employee ID is not taken directly from the user's message. The system provides the asker_id to the tool, so an employee cannot simply enter someone else's ID and access their details.
+
+In Module 3b, we have a check that blocks unauthorized staff IDs before making an AI call. We have also limited the agent to four tool calls so that it does not keep calling tools unnecessarily.
+
+4
+Sometimes the API might fail because of internet problems, server load or rate limits. In that situation, our application does not immediately stop working.
+
+In Module 1, we have implemented a retry mechanism that tries the API call three times. After every failed attempt, it waits for some time before trying again. The waiting time increases with every attempt, which is called exponential backoff.
+
+If it still fails after three attempts, the application displays a message asking the employee to try again later. We also checked this by disconnecting the Wi-Fi to see how the application handles the failure.
+
+5
+.Only the information required to answer the employee's question is sent to the model. This includes the relevant handbook information, tool definitions and test data.
+
+We keep API keys and passwords in the .env file instead of writing them directly in the code. We have also added this file to .gitignore so that it does not get uploaded to GitHub.
+
+Another important thing is that the employee ID is provided by the system and not taken from the chat message. This prevents users from trying to access another employee's information by changing their prompts.
+
+We also use made-up employee data for testing instead of actual employee details.
+
+6
+.I did not cleary underatand this q but i know that we use chromadb for our databse to store the embedding in vector format and vectors to map the ids of rule to the correct passages 
+
+7
+.The cost of one answer depends on the number of tokens used and how many API calls are required. We use LangSmith to track token usage, response time and API cost.
+
+In Module 3b, the agent usually needs two or three AI calls. First, the model decides which tool should be used. Then the tool executes and returns the result. Finally, the model uses that result to prepare the response for the employee.
+
+We also check the average response time and cost through our evaluation reports. This helps us understand how efficiently our application is working.
+
 8.
