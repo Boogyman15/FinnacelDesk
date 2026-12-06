@@ -37,7 +37,7 @@ For each question, write two or three sentences in your own words, with one real
 
 1.For a production level software there are various parts requiremnt stating from the development phase testing deployment and production , there are diffrent model tools and decisions to be made accordingly hence there are various parts in the architecture .
 2.We know a answer given by my model is correct by looking a reviewing the rule ftom the handbook that matches with the citetion given by the model it also passes our diffrent testcases and evals for it to be verified .
-3.
+3.The agent is not allowed to fake any information we ensure ths by speicifcally givnig it tools and handbokos of rules to cite and refer the information and not mkae it on its own agenst can not give the parameters o the tool by its own eg cannot give and asker_id it is to be given by the system or desk. 
 4.When an API call fails or limits us that is throttles it may happeen due to server load on the api system or our connectivity our system must retry three times after wating a while after each try , even after retrying it fails then it must politery reply to the employee that there is an issue with the server or connection issue and try again later after some time .
 5.only the data about the functions and gernal information goes to the model all secretes passwords and api keys are put in a safe enviorment .env file that is not committed on git 
 6.I did not cleary underatand this q but i know that we use chromadb for our databse to store the embedding in vector format and vectors to map the ids of rule to the correct passages 
