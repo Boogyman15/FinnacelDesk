@@ -71,3 +71,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Done:** Implemented decide_claim() with three rules, all tests pass (11/11 module 4, 43/43 total), receipt flow approved automatically, check.py 8/8 passed.
 **Decision:** Student requested git operations; updating state and audit files, then staging and committing.
 
+## Finish, 2026-12-06T16:25:33Z
+**Student said:** (commit request)
+**Done:** Updated guide-state.md and audit.md, staged 8 files (claim_rules.py and 7 guide-docs files), key check found nothing, committed with message "Module 4: deciding a claim in code".
+**Decision:** Module 4 complete.
+
