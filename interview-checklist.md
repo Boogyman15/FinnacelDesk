@@ -41,7 +41,7 @@ Our project has different parts like the chat interface, server, handle() functi
 We have separated these parts so that the code is easier to understand, manage and debug. If everything was written in one place, it would become difficult to make changes later. I don't think we need too many additional frameworks or agents for this project because they would make it unnecessarily complicated.
 
 2
-.We check the AI's answer using the employee handbook. Whenever the model gives an answer, it refers to a particular rule ID, which we can compare with the actual rule in the handbook.
+We check the AI's answer using the employee handbook. Whenever the model gives an answer, it refers to a particular rule ID, which we can compare with the actual rule in the handbook.
 
 In Module 2, we use ChromaDB to search for relevant handbook information using embeddings. It finds passages based on the meaning of the question rather than just matching keywords. We also check whether the rule ID mentioned by the model was actually returned by the search. If the model generates a rule ID that does not exist in the search results, our code removes that reference.
 
