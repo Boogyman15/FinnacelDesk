@@ -143,3 +143,10 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Done:** Wrote code generation plan with 8 steps: implement 3 functions, run unit tests, build index, integration tests with ask.py, system validation, document results. Each step has checkboxes and explains what and why.
 
 **Decision:** Code Generation Plan approved. Beginning code implementation.
+
+## Code and Test Run, 2026-12-05T17:31:46Z
+**Student said:** "git add -A"
+
+**Done:** Implemented split_into_rules() in build_index.py, search() and found_rule_ids() in handbook_search.py. All unit tests passed (6 passed, 1 skipped). Built index with 12 rules. Integration test showed FIN-001 cited correctly. System validation passed 8/8 checks. Staged all changes.
+
+**Decision:** Code and Test Run complete. All checklist items PASS. Ready for Finish stage.

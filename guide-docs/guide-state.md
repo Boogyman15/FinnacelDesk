@@ -1,7 +1,7 @@
 # G.U.I.D.E. State
 
-**Current stage:** Code and Test Run
+**Current stage:** Finish
 
-**Stages completed:** Start, Requirements, Execution Plan, Code Generation Plan
+**Stages completed:** Start, Requirements, Execution Plan, Code Generation Plan, Code and Test Run
 
-**Next stage:** Finish
+**Next stage:** Complete (ready for commit)
