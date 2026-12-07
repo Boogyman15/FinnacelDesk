@@ -19,7 +19,7 @@
    "search_handbook"
   ]
  },
- "latency_seconds": 1.056,
+ "latency_seconds": 2.439,
  "response": {
   "candidates": [
    {
@@ -27,13 +27,13 @@
      "parts": [
       {
        "function_call": {
-        "id": "call_14546820836862734432",
+        "id": "call_12547288219597073338",
         "args": {
          "question": "How many days do I have to submit an expense claim?"
         },
         "name": "search_handbook"
        },
-       "thought_signature": "EqQBCqEBAVjVB3viJ2_u-eaCAd0B2r_JUa0h2JRDyaJbdzgRHj6Y2AWuRrPxyJSE-6VUqUCErPc8fKX-STgI1-X76zDQAtqroF1D4oFhm9IQZvAbgboGgVyuZV4gHTQxnCIVC3KnS8XZY-55ZoEJIJFESqx3XzGK8jOgi-lB1g54NbQKKu5Q82LodmTdltKnlYFwWY5sLGDzNyA5MBgYmbyv_lPtM1M="
+       "thought_signature": "EqQBCqEBAVjVB3sHH1hPp_vGaY7Wx8FT7b7KRbywepgxohBNl0klhMwQXRiDWekbnO16eA9gFw0xPtPtMPxHjB1ngALoIYrybr29l2EQ7-j7T0LP-VBYUwsCdJvtGMpbmte2yLw1bPsWv6MSTZXSx78Htn4j-16c6JH5XfbQ5FAQTOjSck6FPiZeN2ypKjOv44Mo45uay8jBCQupngO5Uwx5qz5-nH0="
       }
      ],
      "role": "model"
@@ -43,7 +43,7 @@
    }
   ],
   "model_version": "gemini-3.5-flash-lite",
-  "response_id": "IYIRa_DeKvrs694PqfyE0QE",
+  "response_id": "CHgWa-CFFv7M694PzbvF2A8",
   "usage_metadata": {
    "candidates_token_count": 28,
    "prompt_token_count": 552,

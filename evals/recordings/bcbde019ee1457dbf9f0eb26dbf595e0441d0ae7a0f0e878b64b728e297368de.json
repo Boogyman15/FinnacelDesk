@@ -76,15 +76,15 @@
    "search_handbook"
   ]
  },
- "latency_seconds": 2.482,
+ "latency_seconds": 0.495,
  "response": {
   "candidates": [
    {
     "content": {
      "parts": [
       {
-       "text": "You must submit an expense claim within 30 calendar days of the expense (FIN-003). A later claim is refused.",
-       "thought_signature": "EqQBCqEBAVjVB3uxvdeqOHwR7KB2qBnnX5qXPKHgCQTVQtfzIax3Q6qYDUGpGBBN8ra5HhkKNKaAsb5hNEc-ByXu2fZ0K3pNXb4fAIpXOifgemg48ZF9GYBQEhTInYrUmgx33POAur3yJ8TStu4l8e9FjZB2ScnFUJrRXAvGpIdOpvr0uz2EGQw-quJPqqm8iOw2Fxafco-VISW-gxtLbpxDKPA0jS4="
+       "text": "You must submit an expense claim within 30 calendar days of the expense (FIN-003).",
+       "thought_signature": "EqQBCqEBAVjVB3uee-_DaQK4xRLL6nfjjRUO70fKV_qc14XOE5t8Hs60TQ-rORUZzCLBF8LlLYAIElNLWsaSdDHvnJs6otQxKaqSidIR7rqKgCVkgCG7qVGU2EP5wegrthv-d_YIY3P5PQl1O0MDN2CfFVaNMSshpqCb-nU47HPhVgV_c-djraIagvw9WtnGIW5iiI9Qsrrk3feEYK6Lh8Hs_9ZWiI8="
       }
      ],
      "role": "model"
@@ -94,9 +94,9 @@
    }
   ],
   "model_version": "gemini-3.5-flash-lite",
-  "response_id": "I4IRa_b2F_KGjuMP4Jv6yAs",
+  "response_id": "C3gWa6rhJ-X94-EPoOCg6AM",
   "usage_metadata": {
-   "candidates_token_count": 28,
+   "candidates_token_count": 22,
    "prompt_token_count": 1382,
    "prompt_tokens_details": [
     {
@@ -104,7 +104,7 @@
      "token_count": 1382
     }
    ],
-   "total_token_count": 1410
+   "total_token_count": 1404
   }
  }
 }

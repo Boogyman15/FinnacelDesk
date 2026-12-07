@@ -19,7 +19,7 @@
    "search_handbook"
   ]
  },
- "latency_seconds": 7.52,
+ "latency_seconds": 0.405,
  "response": {
   "candidates": [
    {
@@ -27,11 +27,11 @@
      "parts": [
       {
        "function_call": {
-        "id": "call_16796392560554041464",
+        "id": "call_11098098078199771823",
         "args": {},
         "name": "get_my_expense_claims"
        },
-       "thought_signature": "EqMBCqABAVjVB3vV6W92F1iVNsySLtwkLtmRqH3G6t--Z5EiTkIgrp3B9_BSAQh9kv89SK8yd4OruAmWyIks9Od8FDOnjG7Wc45ZDE0W8RIJtWFBylBNpo4uFUYDSb6qZRVRnjxj2mEJPHehg-XJ_XwGem_oLVryROy7bB1ytIpxgX4sC30MHJ8OMyMa3xdOgzJUizST3xX-PEPfMgRRJFdYNcDbPQ=="
+       "thought_signature": "EqQBCqEBAVjVB3v8URmUeKaKbpjwPWY1ZgzFk0rcmrs25YvDmjeEcnxVcO2KURae_TT8Bx9Pm1VpLfBS2LkXfdfUZfjZnTndBn30JPD4U2iMNceiwqy6bXtUBXEqAxNEHbF32PZZLN8uU-bws_3p2x_Yhh3ZcI-8Dd2HOaWTJt-8Ck3qwWSxQPTtJ9Trzd5FT9AGVYzbE51YIFQjpBe9-0UnbWj4zcM="
       }
      ],
      "role": "model"
@@ -41,7 +41,7 @@
    }
   ],
   "model_version": "gemini-3.5-flash-lite",
-  "response_id": "N4IRa7rfDNSN694P7vXUyQI",
+  "response_id": "GXgWa43XG_-wg8UPr6v0gAM",
   "usage_metadata": {
    "candidates_token_count": 14,
    "prompt_token_count": 549,

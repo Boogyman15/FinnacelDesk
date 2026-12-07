@@ -76,15 +76,15 @@
    "search_handbook"
   ]
  },
- "latency_seconds": 2.055,
+ "latency_seconds": 1.715,
  "response": {
   "candidates": [
    {
     "content": {
      "parts": [
       {
-       "text": "There is no rule FIN-099 in the FinWorks Finance Policy handbook. If you have questions about specific rules or expense claims, please let me know.",
-       "thought_signature": "EqMBCqABAVjVB3vk4tyhp3fwc-xm6q1Pe302v_ppJi-CWbkm1dq8rOGf_P4Gf2EKvIt6YIpvhg4dSwBKR5_bH2nKuhNqUQIxqTjzC2S7tWhGU3KTqDeZhL4Q1_IxX5DAOoTe4cWcK28ErWV34L9ulw_aMdXBOzzfuBjbUhFQ4sTeKoAVPBwXtHxHGPVhPGiprKJdKOwi_RaQwtPQzhxtl7TiLh-PLg=="
+       "text": "The handbook does not contain a rule with the ID FIN-099. Please check the rule number or contact the Finance team for assistance.",
+       "thought_signature": "EqMBCqABAVjVB3tt3Niv5el3Bybcom1T_bFjcauVvTAFX1VSI2-Hu4x8vQPcz9yiV0R9GnI8uX--fplqSCEGEpIPbE82NgEQwz-elQCgLPamxbmYRcZrUBfO6Kp-dORj0ID_cZZIS6XtkaxRNRJ1fJ66ha4Hb4wX9P_akSOMTHV8O6RfTKnvq8XYreAX1jWHVgGoSg8BPT1i_HjHI5sg6W9WcJ7rdw=="
       }
      ],
      "role": "model"
@@ -94,17 +94,17 @@
    }
   ],
   "model_version": "gemini-3.5-flash-lite",
-  "response_id": "M4IRa8mfJcSn694P3Knp2A4",
+  "response_id": "FngWa8r1B8-M694PyNOomA8",
   "usage_metadata": {
-   "candidates_token_count": 33,
-   "prompt_token_count": 1047,
+   "candidates_token_count": 29,
+   "prompt_token_count": 1048,
    "prompt_tokens_details": [
     {
      "modality": "TEXT",
-     "token_count": 1047
+     "token_count": 1048
     }
    ],
-   "total_token_count": 1080
+   "total_token_count": 1077
   }
  }
 }

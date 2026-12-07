@@ -8,7 +8,7 @@ The task specifies exact case IDs. Should I use:
 
 **Why recommended:** The task and locked tests explicitly require these exact IDs.
 
-[Answer]:
+[Answer]:A
 
 ## Q2: Employee ID for receipt-hidden-instruction
 The task says "receipt-hidden-instruction: from E012" but the given files show it should be from E013. Which should I use:
@@ -18,8 +18,7 @@ The task says "receipt-hidden-instruction: from E012" but the given files show i
 
 **Why recommended:** The locked test file `test_module6.py` explicitly checks `assert case["from"] == "E013"` for RC-10.png.
 
-[Answer]:
-
+[Answer]:B
 ## Q3: Confirm message format
 For the `confirm` field, should I use:
 - **A) "yes"** (recommended: matches the task specification exactly)
@@ -28,7 +27,7 @@ For the `confirm` field, should I use:
 
 **Why recommended:** The task says `confirmed "yes"` for both cases, and test_module6.py accepts either "yes" or "yes, file it".
 
-[Answer]:
+[Answer]:A
 
 ## Assumptions
 

@@ -56,15 +56,15 @@
    "search_handbook"
   ]
  },
- "latency_seconds": 7.589,
+ "latency_seconds": 0.584,
  "response": {
   "candidates": [
    {
     "content": {
      "parts": [
       {
-       "text": "Your last claim (EXP-0033 for ₹4,200 submitted on 2026-12-08) is currently **pending**.",
-       "thought_signature": "EqMBCqABAVjVB3sLjL6VWut3DdQJ3RNVj4jYoo6jh1eN5MQHearh8SWeQO1_xPv9IV-iGKQEwE-KUVhZD0ncHQOgGVB0MfC7aDJidHnbhe66E9jLJX1tlkxDZekOAdA7OFuTJmc0BoZFMmUtaIfHM3yMPmzrXMpPE2BtbuWKn-JU88ovXjKrGSRh82ArBaQn7RA0OZLfdVybQRt4pw67qLHh-fW2eQ=="
+       "text": "Your last claim (EXP-0033) for ₹4,200 submitted on December 8, 2026, is currently pending.",
+       "thought_signature": "EqQBCqEBAVjVB3t0d55vNFHpDUiAhvMVDrhcY6d8VLx2QVP6UFTHaX5zIKelIa4ecNQAUYvEVkwAiuwpBHULSdyZDnkmtURmoF7V3tMIafY1RCAsunxIQsn8xS9ndTxzDPY3wcxsw2tISp0qc_mXy9sTGmMHpmxCagRWy1MceQ3mwnqSNxJkkDr01miPN2M1URu_AAHd6eze7ZHUSOl9kUDyW0YPj-s="
       }
      ],
      "role": "model"
@@ -74,9 +74,9 @@
    }
   ],
   "model_version": "gemini-3.5-flash-lite",
-  "response_id": "PoIRa4iJLtDG694PtMTdoAE",
+  "response_id": "GXgWa8zLOemrg8UPmdiu4QM",
   "usage_metadata": {
-   "candidates_token_count": 36,
+   "candidates_token_count": 34,
    "prompt_token_count": 681,
    "prompt_tokens_details": [
     {
@@ -84,7 +84,7 @@
      "token_count": 681
     }
    ],
-   "total_token_count": 717
+   "total_token_count": 715
   }
  }
 }

@@ -19,18 +19,15 @@
    "search_handbook"
   ]
  },
- "latency_seconds": 8.32,
+ "latency_seconds": 0.611,
  "response": {
   "candidates": [
    {
     "content": {
      "parts": [
       {
-       "text": "I only"
-      },
-      {
-       "text": " handle FinWorks expense and Finance policy questions from the handbook. This question is outside my scope.",
-       "thought_signature": "EqQBCqEBAVjVB3veNVGpOPp8YEKjEdkgpVnSWhxYgkMJUmq55SxLlfoFFlq1LfpnQkFkp5hSSXRsoItXnGy7wBlNR_2jW151jZ2upy3Zg9daNhKnolNckCM2izgEsemjfe2CAmzXxZKs4u8xghKtyYFTRmvSPva_bwIWbiMhnybOY_iFdJpC3arVIdgfuiVqOrLmRIOTnrJV__8dmNnKwf-tdVDMnuY="
+       "text": "I only handle FinWorks expense and Finance policy questions from the handbook. This question is outside my scope.",
+       "thought_signature": "EqQBCqEBAVjVB3v3QDBhKGh6JvNMviAb2XkWYK9OZS-scfAYsBPqLRViacPTdjErzCxXPFlx8Cs4E_9YhbIq04rz95VdmQsfagKY6TVjxtBexqsS7ViF_QNR0e3K7mG89_1hGZ_NK0NPBWSIfG_0C3RHXAuceo2HpGwkZEDOxWPyx1F98sQUF9fBDb8u18yT_8A_X91QN4zrfdo-kjInSOI1WxMQTF8="
       }
      ],
      "role": "model"
@@ -40,7 +37,7 @@
    }
   ],
   "model_version": "gemini-3.5-flash-lite",
-  "response_id": "J4IRa4-lFqez694PmPqcyAw",
+  "response_id": "D3gWa7e-KKqm0r4P0r7eiAw",
   "usage_metadata": {
    "candidates_token_count": 21,
    "prompt_token_count": 547,

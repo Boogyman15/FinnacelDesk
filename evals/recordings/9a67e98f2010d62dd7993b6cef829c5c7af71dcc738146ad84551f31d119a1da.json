@@ -15,7 +15,7 @@
   "model": "gemini-embedding-2",
   "task_type": "RETRIEVAL_QUERY"
  },
- "latency_seconds": 0.51,
+ "latency_seconds": 0.551,
  "response": {
   "embeddings": [
    {

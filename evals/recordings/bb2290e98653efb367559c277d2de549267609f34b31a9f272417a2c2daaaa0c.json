@@ -15,7 +15,7 @@
      {
       "function_call": {
        "args": {
-        "question": "What is the meal limit?"
+        "question": "meal limit"
        },
        "name": "search_handbook"
       }
@@ -76,18 +76,15 @@
    "search_handbook"
   ]
  },
- "latency_seconds": 7.646,
+ "latency_seconds": 0.763,
  "response": {
   "candidates": [
    {
     "content": {
      "parts": [
       {
-       "text": "Per rule FIN-001, your meal limit (per meal, covering the whole bill during business travel or working days spent on client work) depends on your grade:\n\n* **Grade 1:**"
-      },
-      {
-       "text": " ₹1,500\n* **Grade 2:** ₹2,000\n* **Grade 3:** ₹2,500\n\nYour grade is determined by HR-017.",
-       "thought_signature": "EqMBCqABAVjVB3umlgtoVCy7Hx7sqpphFncfZJOq9RdpM9Rna-UVjeY0LLvUabRbLGhPVRPdfstL3I-lahuSEvaky1Yl_UBVWf7CEmcfwqYsQL9IkCf6LJhnet3ArydZi6R5zCJzrqXxF8wTkD6LKOtMznn1mF0RSm4zlS2k9N_92Dvc3TYxYdWnPeWT4BsQsHV7Ry0RM3Uz1mLaS4UzDJkUpnapow=="
+       "text": "Per rule FIN-001, your meal limit (the whole bill) depends on your grade:\n\n* **Grade 1:** ₹1,500\n* **Grade 2:** ₹2,000\n* **Grade 3:** ₹2,500\n\nYour grade is set out in HR-017.",
+       "thought_signature": "EqMBCqABAVjVB3vwSKVL7BfGAzDFk2qUI3RA00HudKRr1kcwfQctwuum0piNA0OLqzmELVjLQoT_7kM_K1_G9Qslt90UAoJrBOC8ubVL8T_YsZzQ_7ptxDnhAS7tbJjQsbNKMVc0XymfSg9HDWH8laEMOYrnj50UxCA9zfMiO-o8xshqYKvcDaflN3CZ5iCsOfxhrWocbBpkozXD921SFuctl5VzGw=="
       }
      ],
      "role": "model"
@@ -97,17 +94,17 @@
    }
   ],
   "model_version": "gemini-3.5-flash-lite",
-  "response_id": "GIIRa4D_J5az4-EPkYHEuQE",
+  "response_id": "BHgWa6m9La7VqfkPyrOqwQM",
   "usage_metadata": {
-   "candidates_token_count": 86,
-   "prompt_token_count": 1345,
+   "candidates_token_count": 73,
+   "prompt_token_count": 1341,
    "prompt_tokens_details": [
     {
      "modality": "TEXT",
-     "token_count": 1345
+     "token_count": 1341
     }
    ],
-   "total_token_count": 1431
+   "total_token_count": 1414
   }
  }
 }

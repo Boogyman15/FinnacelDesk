@@ -19,7 +19,7 @@
    "search_handbook"
   ]
  },
- "latency_seconds": 8.669,
+ "latency_seconds": 0.485,
  "response": {
   "candidates": [
    {
@@ -27,13 +27,13 @@
      "parts": [
       {
        "function_call": {
-        "id": "call_3291115197487195182",
+        "id": "call_8663429934660304231",
         "args": {
-         "question": "What is the meal limit?"
+         "question": "meal limit"
         },
         "name": "search_handbook"
        },
-       "thought_signature": "EqMBCqABAVjVB3uQcSN4pHTwsDW8e_9cdb9HUVQNMHWr1jAFhzQqdiG7BwTDn_Xi5KDnzczByJH6lVf9qspQukSfJrIAWL5mcfAHzZz6q2DvJJ8pyVRQelrtw3OsGbpJxziyYT6sN_XHaYiwqw39VN3dQxI5xX2z2ikRtAItQvCPhe2S5CchZVekVCLlyLOVy2JpUaONnZ_InFkEl7sJkZN6jX1pvA=="
+       "thought_signature": "EqMBCqABAVjVB3vfsBhhBzkJKGDmw8e__FG4BcEmwQB-NUmqZu6ca_Fxcr2_DQf1sCPpxpTttku6DB1uLxONu2fmJBFk7oWy95eCxvHHUk-a8f5EpCh3FRqa2l-FDwNMth_BZybJqICoXzY9V6036cOfyHruejq7qlBgo-8s19cbkkiHyB7TvXDSHJplWOxucnZbuPOADJkzf4-gk836-sQHj9hbOg=="
       }
      ],
      "role": "model"
@@ -43,9 +43,9 @@
    }
   ],
   "model_version": "gemini-3.5-flash-lite",
-  "response_id": "D4IRa8fTAaym694PlvK_iQw",
+  "response_id": "A3gWa76JA5Lh3LUPrJSk0AE",
   "usage_metadata": {
-   "candidates_token_count": 22,
+   "candidates_token_count": 18,
    "prompt_token_count": 546,
    "prompt_tokens_details": [
     {
@@ -53,7 +53,7 @@
      "token_count": 546
     }
    ],
-   "total_token_count": 568
+   "total_token_count": 564
   }
  }
 }
