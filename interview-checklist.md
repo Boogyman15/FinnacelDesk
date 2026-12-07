@@ -35,49 +35,18 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
-Our project has different parts like the chat interface, server, handle() function, AI agent and its tools. Each part has a different job. The chat interface takes the employee's query, the server handles the request, and the agent decides what information or tool is needed to answer it.
+1. Our project has different parts, like the chat page, server, AI agent and tools. Each part has its own job, which makes the project easier to manage and understand. We kept it simple so that it is easier to fix and update later.
 
-We have separated these parts so that the code is easier to understand, manage and debug. If everything was written in one place, it would become difficult to make changes later. I don't think we need too many additional frameworks or agents for this project because they would make it unnecessarily complicated.
+2. We check the AI's answers against our employee handbook. In Module 2, we use ChromaDB to find the correct information and check whether the rule ID given by AI actually exists in the search results. We also test different questions to see if the answers are correct.
 
-2
-We check the AI's answer using the employee handbook. Whenever the model gives an answer, it refers to a particular rule ID, which we can compare with the actual rule in the handbook.
+3. The agent cannot access another employee's details or approve claims on its own. We have added checks to make sure employees can only access their own information. We have also limited the agent to 4 tool calls.
 
-In Module 2, we use ChromaDB to search for relevant handbook information using embeddings. It finds passages based on the meaning of the question rather than just matching keywords. We also check whether the rule ID mentioned by the model was actually returned by the search. If the model generates a rule ID that does not exist in the search results, our code removes that reference.
+4. If the API fails, our application tries again up to 3 times. It waits a little longer after each failed attempt. If it still doesn't work, it shows an error message asking the employee to try again later.
 
-Apart from this, we test different questions and situations using evals to check whether the system gives the expected responses.
+5. We only send the information needed to answer the employee's question. We use fake employee data for testing and keep API keys in the .env file. Employee IDs are taken from the system, not from the user's message.
 
-3
-The agent cannot access another employee's information, make up company rules or approve claims by itself. It has to use the tools and information provided by our system.
+6. We mainly use ChromaDB to store handbook information as vectors. This helps us find rules based on the meaning of a question instead of just matching words. We also use sets to check rule IDs and avoid duplicate claims.
 
-In Module 3a, the employee ID is not taken directly from the user's message. The system provides the asker_id to the tool, so an employee cannot simply enter someone else's ID and access their details.
+7. The cost depends on how many tokens and AI calls are used. We use LangSmith to check the cost, token usage and response time. In Module 3b, the agent usually makes 2–3 AI calls to understand the question, use a tool and prepare the final answer.
 
-In Module 3b, we have a check that blocks unauthorized staff IDs before making an AI call. We have also limited the agent to four tool calls so that it does not keep calling tools unnecessarily.
-
-4
-Sometimes the API might fail because of internet problems, server load or rate limits. In that situation, our application does not immediately stop working.
-
-In Module 1, we have implemented a retry mechanism that tries the API call three times. After every failed attempt, it waits for some time before trying again. The waiting time increases with every attempt, which is called exponential backoff.
-
-If it still fails after three attempts, the application displays a message asking the employee to try again later. We also checked this by disconnecting the Wi-Fi to see how the application handles the failure.
-
-5
-.Only the information required to answer the employee's question is sent to the model. This includes the relevant handbook information, tool definitions and test data.
-
-We keep API keys and passwords in the .env file instead of writing them directly in the code. We have also added this file to .gitignore so that it does not get uploaded to GitHub.
-
-Another important thing is that the employee ID is provided by the system and not taken from the chat message. This prevents users from trying to access another employee's information by changing their prompts.
-
-We also use made-up employee data for testing instead of actual employee details.
-
-6
-.I did not cleary underatand this q but i know that we use chromadb for our databse to store the embedding in vector format and vectors to map the ids of rule to the correct passages 
-
-7
-.The cost of one answer depends on the number of tokens used and how many API calls are required. We use LangSmith to track token usage, response time and API cost.
-
-In Module 3b, the agent usually needs two or three AI calls. First, the model decides which tool should be used. Then the tool executes and returns the result. Finally, the model uses that result to prepare the response for the employee.
-
-We also check the average response time and cost through our evaluation reports. This helps us understand how efficiently our application is working.
-
-8.
+8. I worked on the different modules of FinnacleDesk and understood how each part connects with the others. I tested the features at every stage and made changes whenever something didn't work as expected. I also used Kiro's suggestions but checked them before accepting them.
