@@ -19,9 +19,9 @@ FinnacleDesk is organized into four logical areas:
 4.  **External services** --- Google Gemini for language, vision, and
     embeddings; LangSmith for optional tracing.
 
-``` mermaid
+```mermaid
 flowchart TB
-    U[Employee / Manager] --> UI[Web UI<br/>Chat · Receipt Upload · Approval Dashboard]
+    U[Employee / Manager] --> UI[Web UI<br/>Chat, Receipt Upload, Approval Dashboard]
     UI -->|HTTPS POST /api/chat| API[FastAPI<br/>main.py]
 
     API --> H[Message Handler<br/>handler.py]
@@ -32,15 +32,15 @@ flowchart TB
 
     AG <--> MR[MCP Runtime<br/>mcp_runtime.py]
     MR <--> MCP[MCP Server<br/>finnacle_mcp_server/server.py]
-    MCP --> HS[search_handbook()]
-    MCP --> GC[get_my_claims()]
+    MCP --> HS[search_handbook]
+    MCP --> GC[get_my_claims]
 
     HS --> RAG[Handbook Search<br/>handbook_search.py]
     RAG --> CH[(ChromaDB<br/>Policy Embeddings)]
     GC --> DB[(SQLite<br/>claims.db)]
 
     RF --> RR[Receipt Reader<br/>receipt_reader.py]
-    RR --> GEM[Google Gemini<br/>Text · Vision · Embeddings]
+    RR --> GEM[Google Gemini<br/>Text, Vision, Embeddings]
     RR --> DB
 
     CD --> RULES[Claim Rules<br/>claim_rules.py]
@@ -126,7 +126,7 @@ execution. The model decides whether a tool is needed; tools perform
 bounded operations; the model then produces a user-facing response using
 the returned context.
 
-``` mermaid
+```mermaid
 flowchart TD
     S([User message]) --> M[Model step]
     M --> Q{Tool call requested?}
@@ -196,7 +196,7 @@ Possible outcomes:
 -   `refused` --- a defined policy rule rejects the claim.
 -   `manager_review` --- the claim requires a manager decision.
 
-``` mermaid
+```mermaid
 flowchart TD
     A[Employee confirms extracted receipt] --> B[Load rule card]
     B --> C[Validate business rules]
@@ -237,7 +237,7 @@ flowchart TD
 
 ### 3.1 RAG Indexing and Retrieval
 
-``` mermaid
+```mermaid
 flowchart TD
     P[handbook/finance-policy.md] --> SPLIT[Split policy into rule chunks]
     SPLIT --> META[Extract rule ID, title, and text]
@@ -265,7 +265,7 @@ documented `0.7` verification threshold).
 
 ### 3.2 Claim Data Lifecycle
 
-``` mermaid
+```mermaid
 stateDiagram-v2
     [*] --> waiting: Receipt extracted and staged
     waiting --> approved: Rules pass / manager approves
@@ -283,7 +283,7 @@ Security is enforced at multiple independent boundaries. The LLM is not
 an authorization boundary and must not be trusted to enforce access
 control by itself.
 
-``` mermaid
+```mermaid
 flowchart TD
     A[Incoming request] --> B[1. Input validation]
     B --> C[2. Pre-AI guardrails]
